@@ -15,6 +15,7 @@ In Folge Dessen war Trainboard kurze Zeit nicht verfügbar. Alle Costum Traiboar
 - Zuglauf auf Karte
 - Wagenreihung
 - Fahrzeugausstattung
+- Fahrt anheften
 
 ## 🔴 Aktuell nicht verfügbare Funktionen:
 - Zugnummernsuche
