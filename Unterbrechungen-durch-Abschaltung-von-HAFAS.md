@@ -17,9 +17,9 @@ In Folge Dessen war Trainboard kurze Zeit nicht verfügbar. Alle Costum Traiboar
 - Baustelleninformation
 - Fahrt anheften
 - Anschlusssuche
+- Zugnummernsuche
 
 ## 🔴 Aktuell nicht verfügbare Funktionen:
-- Zugnummernsuche
 - Verspätungsdashboard
 
 ## ⚪ Nicht durch die HAFAS-Abschaltung betroffen:
