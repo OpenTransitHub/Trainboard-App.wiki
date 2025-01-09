@@ -27,7 +27,3 @@ In Folge Dessen war Trainboard kurze Zeit nicht verfügbar. Alle Costum Traiboar
 - Wetterinformationen
 - Umsteigezeit-Rechner
 - Wagenreihung
-
-
-_Letzte Aktualisierung: 09.01.2024 // 17:31_
-
