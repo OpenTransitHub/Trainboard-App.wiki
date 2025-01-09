@@ -15,12 +15,13 @@ In Folge Dessen war Trainboard kurze Zeit nicht verfügbar. Alle Costum Traiboar
 - Zuglauf auf Karte
 - Wagenreihung
 - Fahrzeugausstattung
+- Baustelleninformation
 - Fahrt anheften
+- Anschlusssuche
 
 ## 🔴 Aktuell nicht verfügbare Funktionen:
 - Zugnummernsuche
 - Verspätungsdashboard
-- Baustelleninformation
 
 ## ⚪ Nicht durch die HAFAS-Abschaltung betroffen:
 - Wallpaper
