@@ -21,6 +21,7 @@ In Folge Dessen war Trainboard kurze Zeit nicht verfügbar. Alle Costum Traiboar
 
 ## 🔴 Aktuell nicht verfügbare Funktionen:
 - Verspätungsdashboard
+- Haltestellenauskunft im Nahverkehr außerhalb von Österreich
 
 ## ⚪ Nicht durch die HAFAS-Abschaltung betroffen:
 - Wallpaper
