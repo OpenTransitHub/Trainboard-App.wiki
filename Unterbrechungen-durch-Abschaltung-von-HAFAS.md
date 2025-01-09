@@ -13,7 +13,6 @@ In Folge Dessen war Trainboard kurze Zeit nicht verfügbar. Alle Costum Traiboar
 - Zugdetails
 - Zuglauf
 - Zuglauf auf Karte
-- Wagenreihung
 - Fahrzeugausstattung
 - Baustelleninformation
 - Fahrt anheften
@@ -27,6 +26,8 @@ In Folge Dessen war Trainboard kurze Zeit nicht verfügbar. Alle Costum Traiboar
 - Wallpaper
 - Wetterinformationen
 - Umsteigezeit-Rechner
+- Wagenreihung
+
 
 _Letzte Aktualisierung: 09.01.2024 // 17:31_
 
