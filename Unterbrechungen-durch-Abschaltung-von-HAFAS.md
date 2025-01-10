@@ -19,8 +19,10 @@ In Folge Dessen war Trainboard kurze Zeit nicht verfügbar. Alle Costum Traiboar
 - Anschlusssuche
 - Zugnummernsuche
 
+## 🟡 Teilweise verfügbare Funktionen:
+- Pünktlichkeitsdashboard (Keine Daten ab einschließlich 08.01.2025)
+
 ## 🔴 Aktuell nicht verfügbare Funktionen:
-- Verspätungsdashboard
 - Haltestellenauskunft im Nahverkehr außerhalb von Österreich
 
 ## ⚪ Nicht durch die HAFAS-Abschaltung betroffen:
